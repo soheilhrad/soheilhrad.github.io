@@ -66,6 +66,8 @@ defaults:
 exclude:
   - README.md
   - CLAUDE.md
+  - AGENTS.md
+  - opencode.json
   - NOTES.md
   - Gemfile
   - Gemfile.lock
