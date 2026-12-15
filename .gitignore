@@ -13,3 +13,6 @@ _kits/
 .claude/
 # Downloaded sample archives and intermediate files for the tools/ scripts.
 tools/_raw/
+# Stray copies left behind by editors and by hand-editing config files.
+*.bak
+*.orig
