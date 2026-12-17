@@ -74,3 +74,4 @@ exclude:
   - vendor
   - worker
   - tools
+  - the_boat
