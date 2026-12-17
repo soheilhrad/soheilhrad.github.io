@@ -4,9 +4,9 @@ description: Small tools for people between languages.
 url: "https://soheilhrad.github.io"
 baseurl: ""
 lang: en
-# Uncomment and set to your own zone, e.g. Asia/Tehran or Europe/London. Without it,
-# a post dated "today" can count as future on GitHub's servers and silently not publish.
-# timezone: Europe/London
+# A post dated "today" can count as future on GitHub's servers and silently not publish
+# without this, so it must stay set to the zone the dates are written in.
+timezone: America/Chicago
 
 author:
   name: dos
@@ -66,9 +66,12 @@ defaults:
 exclude:
   - README.md
   - CLAUDE.md
+  - AGENTS.md
+  - opencode.json
   - NOTES.md
   - Gemfile
   - Gemfile.lock
   - vendor
   - worker
   - tools
+  - the_boat

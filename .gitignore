@@ -11,5 +11,10 @@ NOTES.md
 # Local-only tooling and unpublished post kits. This repo is public.
 _kits/
 .claude/
+# Local drop folder for drafts and files shared with the assistant. This repo is public.
+the_boat/
 # Downloaded sample archives and intermediate files for the tools/ scripts.
 tools/_raw/
+# Stray copies left behind by editors and by hand-editing config files.
+*.bak
+*.orig
