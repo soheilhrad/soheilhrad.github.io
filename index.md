@@ -20,5 +20,5 @@ last_modified_at: 2026-11-15
 {% include note-cards.html limit=2 %}
 
 {%- if site.email and site.email != "" %}
-<p class="contact"><a href="mailto:{{ site.email }}">{{ t.write_to_us }}</a></p>
+<p class="contact" id="contact"><a href="mailto:{{ site.email }}">{{ t.write_to_us }}</a></p>
 {%- endif %}
